@@ -1,0 +1,15 @@
+yfinance
+plotly
+scikit-learn
+xgboost
+ta
+tensorflow
+seaborn
+statsmodels
+pandas
+numpy
+matplotlib
+vaderSentiment
+feedparser
+requests
+beautifulsoup4
